@@ -54,5 +54,19 @@
     "status": "cumprido",
     "nota": "Lei nº 15.506, de 16/09/2026 (DOU, edição extra), institui a Política Nacional de Minerais Críticos e Estratégicos. Origem: PL 2.780/2024, do dep. Zé Silva (Solidariedade-MG), aprovado na Câmara em 06/05/2026 e no Senado em 02/09/2026. Cria o Conselho Nacional para Industrialização de Minerais Críticos e Estratégicos (Cimce), vinculado à Presidência, e o Fundo Garantidor da Atividade Mineral, com participação da União de até R$ 2 bilhões. Próximo ponto a acompanhar: regulamentação e instalação do conselho.",
     "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15506.htm"
+  },
+  {
+    "id": "SEG-01",
+    "data": "2026-12-03",
+    "status": "cumprido",
+    "nota": "PEC 18/2025 promulgada pelo Congresso em 03/12/2026 como Emenda Constitucional nº 142/2026 (DOU de 03/12/2026, p. 1). O texto promulgado não inclui a redução da maioridade penal, que tramita separadamente.",
+    "fonte": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2500080"
+  },
+  {
+    "id": "SEG-02",
+    "data": "2026-12-04",
+    "status": "cumprido",
+    "nota": "Medida Provisória nº 1.405, de 03/12/2026 (DOU de 04/12/2026), cria o Ministério da Segurança Pública e transforma o Ministério da Justiça e Segurança Pública em Ministério da Justiça, alterando a Lei 14.600/2023. Editada depois da promulgação da EC 142/2026 (SEG-01). A MP tem vigência imediata e precisa ser convertida em lei pelo Congresso no prazo constitucional.",
+    "fonte": "https://www.gov.br/casacivil/pt-br/assuntos/noticias/2026/dezembro/medida-provisoria-cria-ministerio-da-seguranca-publica-e-redefine-atribuicoes-do-ministerio-da-justica"
   }
 ]

@@ -5,5 +5,6 @@
   "AGR-02": { "siglaTipo": "MPV", "numero": 1399, "ano": 2026 },
   "TRA-04": { "siglaTipo": "PLP", "numero": 12, "ano": 2024 },
   "TRA-08": { "siglaTipo": "PL", "numero": 1893, "ano": 2026 },
-  "ECO-01": { "siglaTipo": "PLP", "numero": 299, "ano": 2026 }
+  "ECO-01": { "siglaTipo": "PLP", "numero": 299, "ano": 2026 },
+  "SEG-02": { "siglaTipo": "MPV", "numero": 1405, "ano": 2026 }
 }
