@@ -75,5 +75,12 @@
     "status": "cumprido",
     "nota": "Lei nº 15.588, de 15/12/2026 (DOU de 16/12/2026, retificada em 17/12), originada do PL 6.155/2026 e sancionada sem vetos, fixa em lei as alíquotas do Imposto Seletivo (Capítulo IV, arts. 17 a 23), com efeitos a partir de 02/02/2027. Inclui fumígenos, bebidas alcoólicas e açucaradas, veículos, embarcações, aeronaves, bens minerais e concursos de prognósticos (0,5%). Algumas regras do art. 22 valem só até 31/12/2027, e o art. 31 prevê o envio, até 31/05/2027, de projeto com as alíquotas a partir de 2028.",
     "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm"
+  },
+  {
+    "id": "TRA-02",
+    "data": "2026-12-23",
+    "status": "em_andamento",
+    "nota": "Decreto nº 13.219, de 23/12/2026 (DOU de 23/12/2026, edição extra), fixa o salário mínimo em R$ 1.743,00 a partir de 01/01/2027 (R$ 58,10 por dia; R$ 8,30 por hora). O valor anterior era R$ 1.621,00: alta de 7,53%. O INPC de 12 meses até novembro, divulgado pelo IBGE, foi de 4,89%, o que dá ganho real de cerca de 2,5% no reajuste de 2027. A meta vale para todos os anos do mandato; faltam os reajustes de 2028, 2029 e 2030.",
+    "fonte": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13219.htm"
   }
 ]
